@@ -1,15 +1,50 @@
-# UNIT_ECONOMICS
-
-> Draft documentation — update this file with verified project details before submission.
+# Unit Economics – TokenWise
 
 ## Overview
 
-Describe the purpose of TokenWise and the problem it addresses.
+This document describes the proposed cost and revenue structure of TokenWise.
 
-## Current implementation
+## Cost Structure
 
-Document only features that are implemented and verified. Mark planned features as planned.
+Potential operating expenses include:
 
-## Evidence and notes
+- Application hosting.
+- Domain registration.
+- AI API usage.
+- Database hosting, if introduced.
+- Development and maintenance.
+- Monitoring and infrastructure.
 
-Add relevant screenshots, test results, sources, decisions, or measurements. Do not invent results.
+## Revenue Opportunities
+
+Potential future monetization models:
+
+1. Freemium access to basic cost calculations.
+2. Paid advanced reporting.
+3. Subscription plans for development teams.
+4. Enterprise workload analysis.
+
+## Unit Economics Framework
+
+Important metrics for future evaluation:
+
+- Customer Acquisition Cost (CAC).
+- Average Revenue Per User (ARPU).
+- Customer Lifetime Value (LTV).
+- Monthly Recurring Revenue (MRR).
+- Infrastructure cost per user.
+- Gross margin.
+
+## Current Business Status
+
+TokenWise is currently a project prototype.
+
+No verified paying customers, revenue, subscription data, or operating cost measurements are available.
+
+## Future Work
+
+- Measure actual hosting expenses.
+- Estimate cost per active user.
+- Validate willingness to pay.
+- Calculate CAC and LTV using real data.
+- Evaluate subscription pricing.

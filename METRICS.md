@@ -1,15 +1,51 @@
-# METRICS
-
-> Draft documentation — update this file with verified project details before submission.
+# Product Metrics – TokenWise
 
 ## Overview
 
-Describe the purpose of TokenWise and the problem it addresses.
+This document defines the metrics that can be used to evaluate TokenWise.
 
-## Current implementation
+## Product Usage Metrics
 
-Document only features that are implemented and verified. Mark planned features as planned.
+- Number of workloads created.
+- Number of cost calculations performed.
+- Number of AI-assisted workload analyses.
+- Number of returning users.
+- Number of model comparisons performed.
 
-## Evidence and notes
+## Performance Metrics
 
-Add relevant screenshots, test results, sources, decisions, or measurements. Do not invent results.
+- Page loading time.
+- Cost calculation response time.
+- AI workload parsing response time.
+- API failure rate.
+- Application availability.
+
+## Business Metrics
+
+- Monthly Active Users (MAU).
+- Customer Acquisition Cost (CAC).
+- Conversion rate.
+- Monthly Recurring Revenue (MRR).
+- Customer retention rate.
+
+## Product Quality Metrics
+
+- Input validation success rate.
+- Workload parsing accuracy.
+- Cost calculation correctness.
+- Recommendation relevance.
+- User satisfaction.
+
+## Current Measurement Status
+
+The above are proposed metrics.
+
+No analytics dashboard, verified user counts, customer conversion data, or production performance measurements are claimed.
+
+## Future Improvements
+
+- Add privacy-conscious usage analytics.
+- Track calculation events.
+- Measure parsing accuracy using test datasets.
+- Monitor application errors.
+- Collect user feedback.
