@@ -1,15 +1,45 @@
-# PRICING_SOURCES
+# Pricing Sources – TokenWise
 
-> Draft documentation — update this file with verified project details before submission.
+## Purpose
 
-## Overview
+TokenWise uses reference API pricing to estimate monthly AI workload costs and compare potential optimization opportunities.
 
-Describe the purpose of TokenWise and the problem it addresses.
+## Reference Sources
 
-## Current implementation
+The following official provider resources should be used to verify pricing:
 
-Document only features that are implemented and verified. Mark planned features as planned.
+1. OpenAI API Pricing  
+   https://developers.openai.com/api/docs/pricing
 
-## Evidence and notes
+2. Anthropic API Pricing  
+   https://platform.claude.com/docs/en/about-claude/pricing
 
-Add relevant screenshots, test results, sources, decisions, or measurements. Do not invent results.
+3. Google Gemini API Pricing  
+   https://ai.google.dev/gemini-api/docs/pricing
+
+## Pricing Information
+
+Pricing may include:
+- Input tokens per million tokens.
+- Output tokens per million tokens.
+- Cached input token rates.
+- Batch processing rates.
+- Model-specific pricing differences.
+
+## Calculation Approach
+
+Monthly cost is estimated using:
+
+`(Input tokens × Input price + Output tokens × Output price) / 1,000,000`
+
+The calculation is multiplied by monthly request volume.
+
+## Important Notes
+
+- Prices can change without notice.
+- Provider prices may vary by model, region and service tier.
+- TokenWise uses reference prices maintained in its cost engine.
+- Pricing values must be checked against official provider sources before production decisions.
+- Estimates are not actual provider invoices.
+
+Last documentation review: December 2026.
